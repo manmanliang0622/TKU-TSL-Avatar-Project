@@ -1,4 +1,4 @@
-"""手譯橋 AWS 版後端（EC2 Auto Scaling 與 Elastic Beanstalk 共用同一支）。
+"""譯手通 AWS 版後端（EC2 Auto Scaling 與 Elastic Beanstalk 共用同一支）。
 
 與學校主機的 bundle_server.py 差在三件事：
 - /clip、/clips 從私有 S3 讀，不讀本機 recordings/

@@ -1,5 +1,5 @@
 #!/bin/bash
-# 在 Amazon Linux 2023 上安裝手譯橋（網頁＋API＋Knee42 辨識），裝好後做成 AMI 給 Auto Scaling 用。
+# 在 Amazon Linux 2023 上安裝譯手通（網頁＋API＋Knee42 辨識），裝好後做成 AMI 給 Auto Scaling 用。
 # 用法：setup_ec2.sh <CLIP_BUCKET> <DB_HOST> <DB_SECRET_ARN>
 set -euxo pipefail
 BRANCH=feat/aws-learner-lab

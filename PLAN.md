@@ -1,4 +1,4 @@
-# 手譯橋 SignBridge — 完整開發規劃書
+# 譯手通 SignTranslate — 完整開發規劃書
 
 > 最後更新：2026-07-10
 > 目標：讓網站可被搜尋、手語辨識接 MediaPipe + 自訓模型、手語生成接虛擬人模型、收藏與紀錄可跨裝置。
@@ -76,7 +76,7 @@ GPU 後端（FastAPI）
 - [ ] 公開網址可開啟，手機也正常
 - [ ] 貼到 LINE / Facebook 有預覽圖和標題
 - [ ] Search Console 顯示 sitemap「成功」
-- [ ] 1–4 週後搜「手譯橋 SignBridge」找得到
+- [ ] 1–4 週後搜「譯手通 SignTranslate」找得到
 
 ### 常見坑
 - 中文檔名（`彩色圖_aligned.webp` 等）在 Cloudflare Pages 沒問題，但若改用其他主機出現破圖，就把圖檔改英文名。
